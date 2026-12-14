@@ -20,7 +20,6 @@ public class Banco {
                 return;
             }
         }
-
         System.out.printf("Operaciones finalizadas. Saldo final: %.2f €%n", cuenta.getSaldo());
     }
 }
